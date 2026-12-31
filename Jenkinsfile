@@ -6,8 +6,8 @@ pipeline {
         SSH_CREDENTIAL = 'target-key'
         REPO_URL       = 'https://github.com/Sujal-thool/jenkins-pipeline-pythonapp.git'
         BRANCH         = 'main'
-        REMOTE_USER    = 'ubuntu'
-        REMOTE_PATH    = '/home/ubuntu/python-app'
+        REMOTE_USER    = 'ec2-user'
+        REMOTE_PATH    = '/home/ec2-user/python-app'
     }
     
     
