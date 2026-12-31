@@ -2,12 +2,12 @@ pipeline {
     agent any
 
     environment {
-        SERVER_IP      = '172.31.36.196' //target-server private ip  
-        SSH_CREDENTIAL = 'target-server-key'
-        REPO_URL       = 'https://github.com/Sujal-thool/jenkin-target-pipeline.git'
+        SERVER_IP      = '172.31.44.167' //target-server private ip  
+        SSH_CREDENTIAL = 'target-key'
+        REPO_URL       = 'https://github.com/Sujal-thool/jenkins-pipeline-pythonapp.git'
         BRANCH         = 'main'
         REMOTE_USER    = 'ubuntu'
-        REMOTE_PATH    = '/home/ubuntu/node-app'
+        REMOTE_PATH    = '/home/ubuntu/python-app'
     }
     
     
